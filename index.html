@@ -68,7 +68,7 @@
         <p class="section-label">About</p>
         <p>I’m an Honors Computer Science student at Western University (graduating May 2027). I care about systems that are measurable, resilient, and honest about their constraints. I build software you can test, ship, and still understand six months later.</p>
         <p>Currently I’m an AI Engineer Intern at Kouano in Calgary, building open-weight music generation: inference, quality gating, editing, stems, and a public REST API. Before that I interned at RBC on global and domestic payment processing, BioAro on full-stack biotech features, SteepDeep on geospatial pipelines, Ribbon on React UI, and the Government of Ontario on reporting and live maps.</p>
-        <p>Outside internships I build things like PokeQuant (TCG market analytics) and ship hackathon/course systems across ML, computer vision, and full-stack product work.</p>
+        <p>Outside internships I build things like PokéQuant (TCG market analytics) and ship hackathon/course systems across ML, computer vision, and full-stack product work.</p>
         <a class="resume-link" href="files/Arjun_Atwal_Resume.pdf" target="_blank" rel="noopener noreferrer">View Full Résumé <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </section>
 
@@ -79,6 +79,7 @@
           <p class="when">May 2026 — Present</p>
           <div>
             <h3>AI Engineer Intern · <span class="place">Kouano</span></h3>
+            <p class="summary">Shipped a production music-generation product end-to-end: sub-10s inference, a quality gate, and an 18-endpoint public API.</p>
             <p>Open-weight, API-first music generation — creator studio, inference stack, and an 18-endpoint OpenAPI REST surface on one engine.</p>
             <ul class="details">
               <li>Shipped the product end-to-end: creator studio (Create → Generating → Result → Editor), dual-audience marketing surface, and an 18-endpoint OpenAPI 3.1 REST API so the same engine powers the app and third-party integrations.</li>
@@ -100,6 +101,7 @@
           <p class="when">Jan — May 2026</p>
           <div>
             <h3>Software Engineer Intern · <span class="place">Royal Bank of Canada</span></h3>
+            <p class="summary">Built an automated test framework across 12 payment APIs plus an Interac stub, cutting pre-prod from minutes-per-round-trip to near-instant.</p>
             <p>Global remittance payments — automated testing and an Interac stub so pre-prod no longer waited on a live rail.</p>
             <ul class="details">
               <li>Designed and implemented a scalable automated testing framework for global remittance payment systems, covering end-to-end validation across 12 APIs and removing manual pre-production test work that previously gated releases.</li>
@@ -118,6 +120,7 @@
           <p class="when">May — Oct 2025</p>
           <div>
             <h3>Software Engineer Intern · <span class="place">BioAro</span></h3>
+            <p class="summary">Shipped production full-stack features and ML pipelines in a precision-health app over a 6-month internship.</p>
             <p>Full-stack precision-health product work — Laravel, REST, SQL, and ML that actually ran in the app.</p>
             <ul class="details">
               <li>Shipped production full-stack features in Laravel and REST over a 6-month internship, improving responsiveness and scaling user interactions across core precision-health workflows rather than one-off prototypes.</li>
@@ -135,6 +138,7 @@
           <p class="when">May — Sep 2024</p>
           <div>
             <h3>Software Engineer Intern · <span class="place">SteepDeep</span></h3>
+            <p class="summary">Automated a Python pipeline from raw imagery to live Mapbox tilesets on S3, removing the manual publishing hand-off.</p>
             <p>Geospatial publishing — raw imagery to live maps without the manual hand-off.</p>
             <ul class="details">
               <li>Built a Python map-generation pipeline that turned raw image assets into optimized tilesets for interactive mapping apps.</li>
@@ -152,6 +156,7 @@
           <p class="when">Jan — May 2024</p>
           <div>
             <h3>Software Engineer Intern · <span class="place">Ribbon Business</span></h3>
+            <p class="summary">Built reusable React UI for financial-calculator flows in short Figma → React cycles.</p>
             <p>React UI for financial-calculator and related flows, iterated with design instead of after ship.</p>
             <ul class="details">
               <li>Built and prototyped React UI components for end-to-end feature development.</li>
@@ -169,6 +174,7 @@
           <p class="when">May — Sep 2023</p>
           <div>
             <h3>Software Engineer Intern · <span class="place">Government of Ontario</span></h3>
+            <p class="summary">Extended XML/XSLT reporting pipelines and built a real-time Mapbox view of field-officer locations.</p>
             <p>Field-officer reporting and a live map instead of static location checks.</p>
             <ul class="details">
               <li>Extended XML/XSLT pipelines on field-officer reporting systems.</li>
@@ -190,8 +196,11 @@
         <article class="card" id="pokequant">
           <p class="when">2025</p>
           <div>
-            <h3>PokeQuant</h3>
-            <p>Quantitative Pokemon TCG analytics — fair value, demand, grading ROI, and sealed tracking across TCGPlayer and eBay.</p>
+            <span class="card-media"><img src="img/projectimg/pokequant.jpg" alt="PokéQuant analytics dashboard" loading="lazy" decoding="async" width="900" height="600"></span>
+            <h3>
+              <a class="card-link" href="https://arjun-atwal.me/projects/pokequant/" target="_blank" rel="noopener noreferrer">PokéQuant <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </h3>
+            <p>Quantitative Pokémon TCG analytics — fair value, demand, grading ROI, and sealed tracking across TCGPlayer and eBay.</p>
             <ul class="details">
               <li>Built multi-source price history across TCGPlayer market prices and eBay raw / PSA 9 / PSA 10 smart prices, plus volume views for TCGPlayer sales and 7-day PSA 10 eBay volume.</li>
               <li>Implemented ML fair-value predictions per card with predicted price, 90% confidence interval, UNDERVALUED / FAIR VALUE / OVERVALUED signal, confidence tier, and ratio versus live market.</li>
@@ -228,6 +237,7 @@
         <article class="card" id="trivia-trials">
           <p class="when">Apr 2024</p>
           <div>
+            <span class="card-media"><img src="img/projectimg/triviahome.png" alt="Trivia Trials game board" loading="lazy" decoding="async" width="2552" height="1580"></span>
             <h3>
               <a class="card-link" href="https://github.com/JustaShadow2/Trivia-Trials" target="_blank" rel="noopener noreferrer">Trivia Trials <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </h3>
@@ -285,6 +295,7 @@
         <article class="card" id="study-squid">
           <p class="when">Jan 2023</p>
           <div>
+            <span class="card-media"><img src="img/projectimg/studysquid.jpg" alt="Study Squid practice app" loading="lazy" decoding="async" width="549" height="548"></span>
             <h3>
               <a class="card-link" href="https://devpost.com/software/study-squid" target="_blank" rel="noopener noreferrer">Study Squid <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </h3>
@@ -304,6 +315,7 @@
         <article class="card" id="bon-voyage">
           <p class="when">Jan 2023</p>
           <div>
+            <span class="card-media"><img src="img/projectimg/bonvoyage.jpg" alt="Bon Voyage trip planner" loading="lazy" decoding="async" width="383" height="383"></span>
             <h3>
               <a class="card-link" href="https://devpost.com/software/adventure-explorer" target="_blank" rel="noopener noreferrer">Bon Voyage <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </h3>
@@ -323,6 +335,7 @@
         <article class="card" id="roadmap-ai">
           <p class="when">Jan 2023</p>
           <div>
+            <span class="card-media"><img src="img/projectimg/roadmapai.jpg" alt="roadmap.ai goal planner" loading="lazy" decoding="async" width="556" height="556"></span>
             <h3>
               <a class="card-link" href="https://devpost.com/software/roadmap-ai" target="_blank" rel="noopener noreferrer">roadmap.ai <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </h3>
@@ -342,6 +355,7 @@
         <article class="card" id="myapply">
           <p class="when">Nov 2022</p>
           <div>
+            <span class="card-media"><img src="img/projectimg/myapply.jpg" alt="myApply recruiter outreach" loading="lazy" decoding="async" width="1064" height="1064"></span>
             <h3>
               <a class="card-link" href="https://myapply-uajanth.vercel.app/" target="_blank" rel="noopener noreferrer">myApply <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </h3>
