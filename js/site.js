@@ -6,11 +6,20 @@
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduceMotion) {
+    let frame = 0;
+    let px = 0;
+    let py = 0;
     window.addEventListener(
       "pointermove",
       (event) => {
-        document.body.style.setProperty("--spot-x", `${event.clientX}px`);
-        document.body.style.setProperty("--spot-y", `${event.clientY}px`);
+        px = event.clientX;
+        py = event.clientY;
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+          frame = 0;
+          document.body.style.setProperty("--spot-x", `${px}px`);
+          document.body.style.setProperty("--spot-y", `${py}px`);
+        });
       },
       { passive: true }
     );
